@@ -22,15 +22,15 @@ El `resources` del módulo hijo debe ir dentro del `resources` del módulo padre
         on: :collection,
         as: :destroy_multiple
       )
-        resources :son do
-          get '(page/:page)', action: :index, on: :collection, as: ''
-          get '/clone', action: 'clone'
-          delete(
-            action: :destroy_multiple,
-            on: :collection,
-            as: :destroy_multiple
-          )
-        end
+      resources :son do
+        get '(page/:page)', action: :index, on: :collection, as: ''
+        get '/clone', action: 'clone'
+        delete(
+          action: :destroy_multiple,
+          on: :collection,
+          as: :destroy_multiple
+        )
+      end
     end
 ```
 
