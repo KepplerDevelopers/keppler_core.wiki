@@ -51,10 +51,14 @@ admin_father_son_clone_path(@father_son, @son)
 ## Controladores
 Mientras el controlador del primer módulo se queda igual, el controlador del segundo módulo, debe crearse un módulo privado como:
 ```ruby
+private
+
 def set_father
    @father_son = Father.find(params[:father_id])
 end
 ```
+Mientras que en la cabecera del controlador, debe agregarse:
+`before_action :set_father`
 
 ## Vistas
 A los paths que regularmente no se les coloca nada, como al Index o New, ahora se les colocará como parámetro, la variable `@father_son` para encontrar el módulo padre al que pertenecen, por ejemplo: 
