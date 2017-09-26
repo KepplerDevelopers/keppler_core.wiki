@@ -58,7 +58,9 @@ def set_father
 end
 ```
 Mientras que en la cabecera del controlador, debe agregarse:
-`before_action :set_father`
+```ruby
+before_action :set_father
+```
 
 ## Vistas
 A los paths que regularmente no se les coloca nada, como al Index o New, ahora se les colocará como parámetro, la variable `@father_son` para encontrar el módulo padre al que pertenecen, por ejemplo: 
