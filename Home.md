@@ -1,1 +1,1 @@
-Welcome to the keppler_admin wiki!
+Documentación sobre módulos, generadores, gemas y errores de Keppler Admin ---------->
