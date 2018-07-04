@@ -1,5 +1,7 @@
 Entrar al siguiente link: https://www.google.com/recaptcha/admin
 
+** Asegúrate que estás usando ReCaptcha v2 **
+
 Colocar la etiqueta y la url de la página en producción
 
 Colocar la `site_key` y la `secret_key` en el `secrets.yml` de la siguiente manera:
