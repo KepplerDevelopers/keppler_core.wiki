@@ -22,4 +22,4 @@ Y agregar a esta lista, las variables que queremos agregar:
 
 y 
 
-`ssh dokku@167.99.152.25 config:set myapp recaptcha_secret_key="MySecretKey"
+`ssh dokku@167.99.152.25 config:set myapp recaptcha_secret_key="MySecretKey"`
