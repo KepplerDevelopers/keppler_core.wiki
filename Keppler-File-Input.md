@@ -30,7 +30,7 @@ params.require(:gallery).permit( { images: [] })
 
 #### Configuring file size
 ```
-= f.input :images, as: :keppler_file, max_size: 5000     # default 225
+= f.input :images, as: :keppler_file, max_size: 5000     # default 225 (KB)
 = f.input :images, as: :keppler_file, max_preview_size: 5000     # default 25600 // 25 MB
 ```
 
