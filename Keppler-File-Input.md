@@ -22,12 +22,16 @@ params.require(:gallery).permit( { images: [] })
 `= f.input :images, as: :keppler_file, type: %w[image video audio pdf]`
 
 #### Allow formats
-```= f.input :images, as: :keppler_file, type: %w[image], formats: [jpg jpeg png svg]
+```
+= f.input :images, as: :keppler_file, type: %w[image], formats: [jpg jpeg png svg]
 = f.input :videos, as: :keppler_file, type: %w[video], formats: [mp4 mkv opg avi]
-= f.input :audios, as: :keppler_file, type: %w[audio], formats: [mp3]```
+= f.input :audios, as: :keppler_file, type: %w[audio], formats: [mp3]
+```
 
 #### Configuring file size
-```= f.input :images, as: :keppler_file, max_size: 5000     # default 225
-= f.input :images, as: :keppler_file, max_preview_size: 5000     # default 25600 // 25 MB```
+```
+= f.input :images, as: :keppler_file, max_size: 5000     # default 225
+= f.input :images, as: :keppler_file, max_preview_size: 5000     # default 25600 // 25 MB
+```
 
 Nota: el input posee un script interno para cada input_id con configuración de lenguaje con el idioma actual e íconos de Simple Line Icon, así como para los tipos y formatos disponibles y para la vista previa cuando el campo ya existe y tiene registros guardados.
