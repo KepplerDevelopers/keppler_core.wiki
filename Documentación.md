@@ -18,6 +18,10 @@ Para usuarios en Linux realizar los siguientes comandos:
 
 `$ gem install keppler`
 
+Para ver la lista de comandos puede escribir:
+
+`$ keppler`
+
 2.- En el símbolo del sistema, cree una nueva aplicación de Keppler:
 
 `$ keppler new myapp`
