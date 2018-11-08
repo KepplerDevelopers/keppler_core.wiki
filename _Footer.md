@@ -1,2 +1,2 @@
 ***
-   Powered by **[Slice Group](http://slicegroup.xyz/)**
+   Powered by **[Keppler](http://slicegroup.xyz/)**
