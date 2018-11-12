@@ -8,7 +8,7 @@ Keppler Admin es un CMS con un entorno de desarrollo que cuenta con una base de 
 * Integración para autenticación de usuarios con Devise
 * Integración para roles de usuarios con Rolify
 * Integración para autorizaciones con Pundit
-* Inegración para el manejo de de paginación con Kaminari
+* Integración para el manejo de de paginación con Kaminari
 * Integración para helpers de formularios con SimpleForm
 * Integración para búsquedas full-text con Ransack
 * Integración con framework fronte-end para el administrativo con AdminLTE
