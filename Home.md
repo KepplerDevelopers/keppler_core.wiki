@@ -1,4 +1,4 @@
-# KEPPLER ADMIN
+![keppler](http://i66.tinypic.com/14bj7nr.png)
 Keppler Admin es un CMS con un entorno de desarrollo que cuenta con una base de gemas ya integradas, de tal forma que acelerará el desarrollo de aplicaciones de vanguardia bajo la plataforma de Ruby on Rails.
 
 ## Características
